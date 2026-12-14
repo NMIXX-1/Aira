@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aira · 个人教学网站</title>
+<meta name="description" content="郑州信息科技职业学校信息工程与人工智能学院Aira老师个人教学网站，主讲 Web 前端开发、MySQL 数据库、Linux 操作系统、网络攻防等课程。">
+<meta property="og:title" content="Aira · 个人教学网站">
+<meta property="og:description" content="深耕信息安全研究，专注培养实战型网络安全人才">
+<meta property="og:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=800&q=80">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=64&h=64&q=80" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 顶部滚动进度条 -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <span class="logo">Aira</span>
+    <nav class="nav-links">
+      <a href="#hero">首页</a>
+      <a href="#about">关于我</a>
+      <a href="#courses">我的课程</a>
+      <a href="#stats">数据统计</a>
+      <a href="#contact">联系方式</a>
+    </nav>
+  </div>
+</header>
+
+<section id="hero" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content reveal">
+    <p class="hero-tag">郑州信息科技职业学校 · 信息工程与人工智能学院</p>
+    <h1>Aira</h1>
+    <p class="hero-line">深耕信息安全研究，专注培养实战型网络安全人才</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#courses">查看课程</a>
+      <a class="btn btn-ghost" href="#contact">联系我</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h2 class="section-title">关于我</h2>
+  <p class="section-sub">ABOUT ME</p>
+  <div class="about-box">
+    <div class="about-photo">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=800&q=80"
+      alt="Aira照片"
+      width="600" height="800"
+      loading="lazy" decoding="async">
+    </div>
+    <div class="about-text">
+      <p>我是Aira，现任教于郑州信息科技职业学校信息工程与人工智能学院。长期从事信息安全方向的教研工作，注重理论与实践结合，课堂风格严谨而务实。</p>
+      <p>主讲《Web 前端开发》《MySQL 数据库》《Linux 操作系统》《网络攻防》等多门课程，累计授课学生 800 余人，发表学术论文 25 篇，致力于把真实攻防场景带入课堂，帮助学生建立扎实的安全意识与工程能力。</p>
+      <div class="skill-tags">
+        <span>Web 前端</span><span>MySQL</span><span>Linux</span><span>网络安全</span><span>教学研究</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="section reveal">
+  <h2 class="section-title">我的课程</h2>
+  <p class="section-sub">MY COURSES</p>
+  <div class="course-grid">
+    <article class="course-card">
+      <div class="course-cover">
+        <img src="https://images.unsplash.com/photo-1477332552946-cfb384aeaf1c?auto=format&fit=crop&w=800&h=500&q=80"
+             alt="Web 前端开发课程配图"
+             width="800" height="500"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="course-body">
+        <div class="course-icon">01</div>
+        <h3>Web 前端开发</h3>
+        <p>从 HTML、CSS 到 JavaScript 与工程化实践，构建现代化网页开发全流程能力。</p>
+      </div>
+    </article>
+    <article class="course-card">
+      <div class="course-cover">
+        <img src="https://images.unsplash.com/photo-1506815444479-bfdb1e96c566?auto=format&fit=crop&w=800&h=500&q=80"
+             alt="MySQL 与 Linux 课程配图"
+             width="800" height="500"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="course-body">
+        <div class="course-icon">02</div>
+        <h3>MySQL 与 Linux</h3>
+        <p>数据库设计与 SQL 优化，结合 Linux 系统管理与运维，打下坚实的后端基础。</p>
+      </div>
+    </article>
+    <article class="course-card">
+      <div class="course-cover">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&h=500&q=80"
+             alt="网络攻防课程配图"
+             width="800" height="500"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="course-body">
+        <div class="course-icon">03</div>
+        <h3>网络攻防</h3>
+        <p>渗透测试与防御实践，模拟真实攻防对抗，培养信息安全的实战思维。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="stats" class="section stats reveal">
+  <h2 class="section-title">数据统计</h2>
+  <p class="section-sub">STATISTICS</p>
+  <div class="stats-grid">
+    <div class="stat-item">
+      <span class="stat-num" data-target="8">0</span>
+      <span class="stat-unit">年+</span>
+      <p class="stat-label">上课教学</p>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="800">0</span>
+      <span class="stat-unit">+</span>
+      <p class="stat-label">学生</p>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="25">0</span>
+      <span class="stat-unit">篇</span>
+      <p class="stat-label">学术论文</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section reveal">
+  <h2 class="section-title">联系方式</h2>
+  <p class="section-sub">CONTACT</p>
+  <div class="contact-box">
+    <p class="contact-item">单位：郑州信息科技职业学校 · 信息工程与人工智能学院</p>
+    <p class="contact-item">方向：信息安全研究</p>
+    <p class="contact-item">邮箱：<a href="mailto:3265719932@qq.com">3265719932@qq.com</a></p>
+  </div>
+  <p class="footer">© 2025 Aira · 保留所有权利</p>
+</section>
+
+<!-- 返回顶部 -->
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+<!-- 背景音乐播放器 -->
+<div class="music-player" id="musicPlayer" title="播放 / 暂停背景音乐">
+  <div class="music-disc" aria-hidden="true">♪</div>
+  <div class="music-bars" aria-hidden="true">
+    <i></i><i></i><i></i><i></i>
+  </div>
+</div>
+<audio id="bgm" src="assets/bgm.mp3" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
